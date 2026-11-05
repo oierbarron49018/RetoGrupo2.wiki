@@ -2,7 +2,7 @@
 
 <h2>Nombre del equipo</h2>
 
-<p>Se permiten:</p>
+<p><b>Se permiten:</b></p>
 <ul>
 <li>Letras de la A a la Z, en mayúsculas y minúsculas.</li>
 <li>Números.</li>
