@@ -18,11 +18,11 @@ de un jugador: nombre, primer apellido y segundo apellido.</p>
 </ul>
 
 <h2>Clonar el Repositorio</h2>
-<img width="500" height="22" alt="image" src="https://github.com/user-attachments/assets/7a281ee3-d84c-454f-a911-d981940a5b4e" />
+<img width="500" height="22" alt="image" src="https://github.com/user-attachments/assets/7a281ee3-d84c-454f-a911-d981940a5b4e"/>
 
 <h2>Compilar el programa</h2>
 <p>El programa se llama <b>Main.java</b> y está dentro de la carpeta <b>\PROG\fase1\PingPong\src</b></p>
 
 <h2>Ejemplo de Uso:</h2>
-<img width="400" height="180" alt="image" src="https://github.com/user-attachments/assets/ad7b91fc-03ce-49ec-90a7-b74f3d3bd48e" />
+<img width="400" height="180" alt="image" src="https://github.com/user-attachments/assets/ad7b91fc-03ce-49ec-90a7-b74f3d3bd48e"/>
 
