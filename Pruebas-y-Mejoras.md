@@ -51,7 +51,7 @@
 </table>
 
 <h2>Comportamiento ante errores</h2>
-<p>Cuando una entrada <b>no</b> cumple el patrón:</p>
+<p><b>Cuando una entrada no cumple el patrón:</b></p>
 <ol>
     <li>Se muestra un mensaje de error.</li>
     <li>Se vuelve a solicitar el mismo dato.</li>
