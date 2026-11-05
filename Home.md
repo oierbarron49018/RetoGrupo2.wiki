@@ -1,0 +1,28 @@
+<h1>Registro de Jugador y Equipo</h1>
+<p>Este programa en Java permite registrar el nombre de un equipo y los datos
+de un jugador: nombre, primer apellido y segundo apellido.</p>
+
+<h1>Funcionalidades</h1>
+<ul>
+<li>Validar el nombre del equipo mediante expresiones regulares.</li>
+<li>Validar el nombre y los dos apellidos del jugador.</li>
+<li>Mostrar los datos registrados por consola.</li>
+</ul>
+
+<h1>Como Ejecutarlo</h1>
+<h2>Requisitos</h2>
+<ul>
+<li>Tener instalado Java JDK 17 o una versión superior</li>
+<li>Tener Git instalado</li>
+<li>Tener una consola o terminal disponible</li>
+</ul>
+
+<h2>Clonar el Repositorio</h2>
+<p>git clone https://github.com/oierbarron49018/RetoGrupo2</p>
+
+<h2>Compilar el programa</h2>
+<p>El programa se llama Main.java, está dentro de la carpeta \PROG\fase1\PingPong\src</p>
+
+<h2>Ejemplo de Uso:</h2>
+<img width="670" height="258" alt="image" src="https://github.com/user-attachments/assets/ad7b91fc-03ce-49ec-90a7-b74f3d3bd48e" />
+
