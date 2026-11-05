@@ -1,6 +1,4 @@
-<h1>Pruebas y mejoras</h1>
-
-<h2>Casos de prueba</h2>
+<h1>Casos de prueba</h1>
 
 <p>Los siguientes casos permiten comprobar si las validaciones del programa funcionan correctamente. El resultado esperado debe compararse con el resultado obtenido al ejecutar cada prueba.</p>
 
