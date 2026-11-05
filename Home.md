@@ -9,7 +9,7 @@ de un jugador: nombre, primer apellido y segundo apellido.</p>
 <li>Mostrar los datos registrados por consola.</li>
 </ul>
 
-<h1>Como Ejecutarlo</h1>
+<h1>Cómo Ejecutarlo</h1>
 <h2>Requisitos</h2>
 <ul>
 <li>Tener instalado Java JDK 17 o una versión superior</li>
@@ -18,11 +18,11 @@ de un jugador: nombre, primer apellido y segundo apellido.</p>
 </ul>
 
 <h2>Clonar el Repositorio</h2>
-<p>git clone https://github.com/oierbarron49018/RetoGrupo2</p>
+<img width="500" height="22" alt="image" src="https://github.com/user-attachments/assets/7a281ee3-d84c-454f-a911-d981940a5b4e" />
 
 <h2>Compilar el programa</h2>
 <p>El programa se llama Main.java, está dentro de la carpeta \PROG\fase1\PingPong\src</p>
 
 <h2>Ejemplo de Uso:</h2>
-<img width="670" height="258" alt="image" src="https://github.com/user-attachments/assets/ad7b91fc-03ce-49ec-90a7-b74f3d3bd48e" />
+<img width="400" height="180" alt="image" src="https://github.com/user-attachments/assets/ad7b91fc-03ce-49ec-90a7-b74f3d3bd48e" />
 
