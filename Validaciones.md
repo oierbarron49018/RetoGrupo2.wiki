@@ -1,4 +1,4 @@
-<h1><b>El programa utiliza expresiones regulares para comprobar los datos introducidos.</b></h1>
+<p><b>El programa utiliza expresiones regulares para comprobar los datos introducidos.</b></p>
 
 <h2>Nombre del equipo</h2>
 
