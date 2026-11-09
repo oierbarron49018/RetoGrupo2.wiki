@@ -18,10 +18,6 @@
 En el menú lateral derecho (Sidebar) de GitHub podrás navegar por las siguientes páginas de documentación que iremos creando:
 
 * [Home](Home)
-  * [Wiki del Proyecto E-Sport — Grupo 2](Home#wiki-del-proyecto-e-sport---grupo-2)
-  * [Equipo de Desarrollo](Home#equipo-de-desarrollo)
-  * [Índice de Contenidos](Home#índice-de-contenidos)
-  * [Estado de Entregables (Fase 1)](Home#estado-de-entregables-fase-1)
 * [Base de Datos](Base-de-Datos)
 * [ED](ED)
 * [PROG](PROG)
