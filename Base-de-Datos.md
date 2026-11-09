@@ -25,7 +25,7 @@ El diseño se basa en las siguientes entidades y relaciones:
 
 ---
 
-## 🔗 Modelo Relacional
+## Modelo Relacional
 El paso a tablas relacionales genera la siguiente estructura, incluyendo Claves Primarias (PK) implícitas, Claves Foráneas (FK) y restricciones de comprobación (CK):
 
 - **Jugadores** (ID_Jugador, Nombre, Apellido, Nacionalidad, Fecha_nacimiento, Sueldo, Nickname, CK_Rol, CK_Posicion)
@@ -39,7 +39,7 @@ El paso a tablas relacionales genera la siguiente estructura, incluyendo Claves 
 
 ---
 
-## 🛡️ Reglas de Negocio y Restricciones (Check)
+## Reglas de Negocio y Restricciones (Check)
 El esquema impone reglas estrictas para garantizar la consistencia de la competición, reflejadas en las restricciones `CK`:
 
 - **Roles (CK_Rol):** Los roles permitidos son: `Cap`, `TItu`, `Sup`.
