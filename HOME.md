@@ -28,5 +28,5 @@ En el menú lateral derecho (Sidebar) de GitHub podrás navegar por las siguient
 
 - **Entornos de Desarrollo (ED):** Definición de ERS y Casos de Uso.
 - **Bases de Datos (BBDD):** Diseño conceptual (MER) validado.
-- **Programación (PROG):** Menú interactivo en Java (`Main_2.java`) operativo con carga en memoria y control de errores (regex, fechas, sueldos).
+- **Programación (PROG):** Menú interactivo en Java (`Main.java`) operativo con carga en memoria y control de errores (regex, fechas, sueldos).
 - **Digitalización (DIGI) / Git:** Estructura de repositorio configurada.
