@@ -5,11 +5,11 @@
 ---
 
 ## Equipo de Desarrollo
-* **Alejandro**
-* **Jon Flores**
-* **Oier Barrón**
-* **Arkaitz**
-* **Unai**
+- **Alejandro**
+- **Jon Flores**
+- **Oier Barrón**
+- **Arkaitz**
+- **Unai**
 
 ---
 
@@ -17,17 +17,20 @@
 
 En el menú lateral derecho (Sidebar) de GitHub podrás navegar por las siguientes páginas de documentación que iremos creando:
 
-* **[Home](Home)** - Página principal (estás aquí).
-* **[1. Especificación de Requisitos (ERS)](ERS)** - Casos de uso, actores y requisitos funcionales.
-* **[2. Base de Datos (MER)](Base-de-Datos)** - Modelo Entidad-Relación, Modelo Relacional y restricciones.
-* **[3. Aplicación de Consola (Java)](App-Consola)** - Documentación de `Main_2.java` (PingPong), métodos de validación de entradas, cálculo de edad y comprobación del SMI.
-* **[4. Reglas de Negocio](Reglas-de-Negocio)** - Restricciones del torneo (equipos pares, mínimo/máximo de jugadores, sueldos, formato todos contra todos).
+* [Home](Home)
+  * [Wiki del Proyecto E-Sport — Grupo 2](Home#wiki-del-proyecto-e-sport---grupo-2)
+  * [Equipo de Desarrollo](Home#equipo-de-desarrollo)
+  * [Índice de Contenidos](Home#índice-de-contenidos)
+  * [Estado de Entregables (Fase 1)](Home#estado-de-entregables-fase-1)
+* [Base de Datos](Base-de-Datos)
+* [ED](ED)
+* [PROG](PROG)
 
 ---
 
 ## Estado de Entregables (Fase 1)
 
-* **Entornos de Desarrollo (ED):** Definición de ERS y Casos de Uso.
-* **Bases de Datos (BBDD):** Diseño conceptual (MER) validado.
-* **Programación (PROG):** Menú interactivo en Java (`Main_2.java`) operativo con carga en memoria y control de errores (regex, fechas, sueldos).
-* **Digitalización (DIGI) / Git:** Estructura de repositorio configurada.
+- **Entornos de Desarrollo (ED):** Definición de ERS y Casos de Uso.
+- **Bases de Datos (BBDD):** Diseño conceptual (MER) validado.
+- **Programación (PROG):** Menú interactivo en Java (`Main_2.java`) operativo con carga en memoria y control de errores (regex, fechas, sueldos).
+- **Digitalización (DIGI) / Git:** Estructura de repositorio configurada.
