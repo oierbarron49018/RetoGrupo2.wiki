@@ -17,7 +17,7 @@
 
 En el menú lateral derecho (Sidebar) de GitHub podrás navegar por las siguientes páginas de documentación que iremos creando:
 
-* [Home](Home)
+* [Inicio](Inicio)
 * [Base de Datos](Base-de-Datos)
 * [ED](ED)
 * [PROG](PROG)
